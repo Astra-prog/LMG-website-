@@ -1,0 +1,7 @@
+{
+  "name": "Lakshmi Graphics - Hyperlocal Image Enhancement",
+  "description": "Lakshmi Graphics connects users to nearby professional image enhancement hubs with AI-powered workflows for studio-quality results.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
